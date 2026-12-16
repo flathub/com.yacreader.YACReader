@@ -43,6 +43,36 @@
     </screenshot>
   </screenshots>
   <releases>
+    <release version="10.6.0" date="2026-12-16" type="stable">
+      <url>https://github.com/YACReader/yacreader/releases/tag/10.6.0</url>
+      <description>
+        <p>YACReader</p>
+        <ul>
+          <li>Show the series, volume, issue number and title in the window title.</li>
+          <li>Fix theme issues and log only errors by default in release builds.</li>
+        </ul>
+        <p>YACReaderLibrary</p>
+        <ul>
+          <li>Show full comic titles consistently and include the series in grid views for lists, labels and search results.</li>
+          <li>Add "Go to location" and "Set as read" to the Continue Reading menu.</li>
+          <li>Flag incompatible custom themes and show missing values in the theme editor.</li>
+          <li>Keep comics in their reading lists when adding files or folders with numbered names.</li>
+          <li>Prevent library updates from getting stuck in symbolic link loops.</li>
+          <li>Fix single-page comics being marked as read before opening them.</li>
+          <li>Improve performance for large libraries.</li>
+        </ul>
+        <p>Server</p>
+        <ul>
+          <li>Extend the v3 API with favorites, Continue Reading, search, full comic details, ratings, library types and original file downloads.</li>
+          <li>Add the set-library-type command.</li>
+        </ul>
+        <p>WebUI</p>
+        <ul>
+          <li>Show full titles in lists, comic pages and the reader.</li>
+          <li>Add "Go to location" to Continue Reading and "Set type" to the library menu.</li>
+        </ul>
+      </description>
+    </release>
     <release version="10.5.1" date="2026-11-13" type="stable">
       <url>https://github.com/YACReader/yacreader/releases/tag/10.5.1</url>
       <description>
