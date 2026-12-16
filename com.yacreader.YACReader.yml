@@ -45,7 +45,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/YACReader/yacreader.git
-        commit: 05dfbd03e18fc5f98a90ae8a92172e92b222b879
+        commit: ad8fab169d6f0747056ddc5ea5b7f78f45be3d0e
       - type: file
         path: com.yacreader.YACReader.appdata.xml
     modules:
